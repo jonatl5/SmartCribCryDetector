@@ -1,0 +1,3 @@
+model,threshold,accuracy,cry_recall,cry_precision,cry_f1,false_negatives,false_positives,model_size_bytes,estimated_tensor_arena_bytes,on_device_latency_ms
+float32_tflite,0.7,0.9479166666666666,0.9375,0.9574468085106383,0.9473684210526315,3,2,12508,56320,
+int8_tflite,0.7,0.9479166666666666,0.9375,0.9574468085106383,0.9473684210526315,3,2,7392,27648,

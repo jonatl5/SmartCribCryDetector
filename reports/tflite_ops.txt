@@ -1,0 +1,15 @@
+float32_tflite:
+  CONV_2D
+  MAX_POOL_2D
+  CONV_2D
+  MEAN
+  FULLY_CONNECTED
+  SOFTMAX
+
+int8_tflite:
+  CONV_2D
+  MAX_POOL_2D
+  CONV_2D
+  MEAN
+  FULLY_CONNECTED
+  SOFTMAX

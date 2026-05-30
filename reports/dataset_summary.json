@@ -1,0 +1,13 @@
+{
+  "class_names": [
+    "non_cry",
+    "cry"
+  ],
+  "model_variant": "main",
+  "smoke_test": false,
+  "test_windows": 96,
+  "train_cry_windows": 224,
+  "train_non_cry_windows": 224,
+  "train_windows": 448,
+  "val_windows": 96
+}

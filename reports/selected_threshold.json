@@ -1,0 +1,16 @@
+{
+  "selected_threshold": 0.7,
+  "selected_model": "int8_tflite",
+  "target_recall": 0.9,
+  "reason": "Selected the lowest-false-positive INT8 threshold that met target recall.",
+  "selected_metrics": {
+    "accuracy": 0.9479166666666666,
+    "cry_precision": 0.9574468085106383,
+    "cry_recall": 0.9375,
+    "cry_f1": 0.9473684210526315,
+    "false_negatives": 3,
+    "false_positives": 2,
+    "true_negatives": 46,
+    "true_positives": 45
+  }
+}

@@ -1,0 +1,4 @@
+model,path,size_bytes
+keras,models\smartcrib.keras,58752
+float32_tflite,models\smartcrib_float_model.tflite,12508
+int8_tflite,models\smartcrib_int8_model.tflite,7392

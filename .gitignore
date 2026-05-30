@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Raw and processed audio/model artifacts can be large.
+data/raw/**
+!data/raw/**/
+!data/raw/**/.gitkeep
+data/raw/donateacry_repo/
+data/processed/**
+!data/processed/
+!data/processed/.gitkeep
+
+# Arduino exports are tracked as source files, but generated alternate exports are ignored.
+arduino/**/build/
